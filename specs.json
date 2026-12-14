@@ -1,0 +1,32 @@
+{
+  "version": "2026.1",
+  "source": "https://www.takipsepetim.com/ucretsiz-araclar",
+  "platforms": {
+    "instagram": {
+      "profile_photo": { "width": 1080, "height": 1080, "ratio": "1:1" },
+      "feed_portrait": { "width": 1080, "height": 1350, "ratio": "4:5" },
+      "feed_square": { "width": 1080, "height": 1080, "ratio": "1:1" },
+      "feed_landscape": { "width": 1080, "height": 566, "ratio": "1.91:1" },
+      "reels_and_story": { "width": 1080, "height": 1920, "ratio": "9:16" },
+      "limits": { "bio_chars": 150, "caption_chars": 2200, "carousel_max_items": 20 }
+    },
+    "tiktok": {
+      "video": { "width": 1080, "height": 1920, "ratio": "9:16" },
+      "profile_photo": { "width": 500, "height": 500, "ratio": "1:1" },
+      "limits": { "bio_chars": 80, "caption_chars": 4000, "photo_carousel_max": 35 }
+    },
+    "youtube": {
+      "video_hd": { "width": 1920, "height": 1080, "ratio": "16:9" },
+      "shorts": { "width": 1080, "height": 1920, "ratio": "9:16", "max_seconds": 180 },
+      "thumbnail": { "width": 1280, "height": 720, "ratio": "16:9", "max_mb": 2 },
+      "banner": { "width": 2560, "height": 1440, "safe_area": "1546x423" },
+      "profile_photo": { "width": 800, "height": 800, "ratio": "1:1" },
+      "limits": { "title_chars": 100, "description_chars": 5000 }
+    },
+    "x": {
+      "profile_photo": { "width": 400, "height": 400, "ratio": "1:1" },
+      "header": { "width": 1500, "height": 500, "ratio": "3:1" },
+      "post_image": { "width": 1600, "height": 900, "ratio": "16:9" }
+    }
+  }
+}
